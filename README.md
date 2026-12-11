@@ -21,7 +21,7 @@ A comparative demographic analysis of the 2022 and 2026 New York gubernatorial e
 
 The database contains 24 records across two election years and four demographic categories: age, gender, race and education.
 
-## Preliminary Findings
+## Key Findings
 
 Based on the current dataset:
 
@@ -36,6 +36,14 @@ SQLite, SQL, Microsoft Excel and GitHub.
 
 ## Methodology and Limitations
 
-Electoral margins are calculated by subtracting Republican vote share from Democratic vote share. Electoral swings represent the difference between the 2026 and 2022 margins.
+Electoral margins are calculated by subtracting Republican vote share from Democratic vote share. Electoral swings represent the difference between the 2026 and 2022 margins, measured in percentage points.
 
-The analysis uses survey-based estimates rather than individual voting records. Differences in survey methodology, sampling and demographic definitions may affect comparability. Original source verification remains pending.
+All 24 input records were cross-checked against the original published survey tables.
+
+The 2022 survey was conducted by NORC, while the 2026 survey was conducted by SSRS using a revised polling methodology. Differences in sampling, survey methods and demographic definitions may affect comparability. Results represent survey-based estimates rather than individual voter transitions.
+
+Data Sources
+
+2022 Fox News Voter Analysis conduced by NORC — New York gubernatorial election.
+
+2026 Fox News Voter Poll conducted by SSRS — New York gubernatorial election.
