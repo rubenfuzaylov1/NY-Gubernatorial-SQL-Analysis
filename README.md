@@ -4,6 +4,14 @@
 
 A comparative demographic analysis of the 2022 and 2026 New York gubernatorial elections using SQL (SQLite) and Microsoft Excel. This project examines changes in voting preferences across 12 demographic groups.
 
+
+## Interactive Power BI Dashboard
+
+(dashboard.png)
+
+(NY%20Gubernatorial%20Analysis.pbix)
+
+
 ## Technical Skills Demonstrated
 
 - Relational database design and primary keys
